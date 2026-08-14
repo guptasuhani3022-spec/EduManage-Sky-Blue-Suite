@@ -416,17 +416,7 @@ EduManage was created to combine **Python programming, OOP, data management, ana
 
 🐍 Python Developer | 🤖 AI/ML Enthusiast | 💻 Computer Science Student
 
-**Focus Areas:**
-
-```text
-Python
-Artificial Intelligence
-Machine Learning
-Deep Learning
-Data Science
-Streamlit
-```
-
+ 
 ---
 
 ## ⭐ Support
