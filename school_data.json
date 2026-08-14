@@ -1,0 +1,71 @@
+{
+    "students": [
+        {
+            "name": "Aarav Sharma",
+            "age": 16,
+            "email": "aarav.sharma@school.edu",
+            "roll_no": "STU-101",
+            "grades": {
+                "Mathematics": 92.5,
+                "Physics": 88.0,
+                "Computer Science": 96.0
+            }
+        },
+        {
+            "name": "Ananya Roy",
+            "age": 17,
+            "email": "ananya.roy@school.edu",
+            "roll_no": "STU-102",
+            "grades": {
+                "Mathematics": 85.0,
+                "Chemistry": 90.0,
+                "English": 91.5
+            }
+        },
+        {
+            "name": "Rohan Verma",
+            "age": 16,
+            "email": "rohan.v@school.edu",
+            "roll_no": "STU-103",
+            "grades": {
+                "Physics": 78.5,
+                "Biology": 84.0,
+                "Mathematics": 80.0
+            }
+        },
+        {
+            "name": "Diya Patel",
+            "age": 15,
+            "email": "diya.patel@school.edu",
+            "roll_no": "STU-104",
+            "grades": {
+                "Computer Science": 99.0,
+                "Mathematics": 94.0,
+                "Physics": 91.0
+            }
+        }
+    ],
+    "teachers": [
+        {
+            "name": "Dr. Vikram Malhotra",
+            "age": 42,
+            "email": "v.malhotra@school.edu",
+            "subject": "Mathematics",
+            "emp_id": "TCH-001"
+        },
+        {
+            "name": "Prof. Meera Kapoor",
+            "age": 38,
+            "email": "m.kapoor@school.edu",
+            "subject": "Physics",
+            "emp_id": "TCH-002"
+        },
+        {
+            "name": "Mr. Rajesh Sengupta",
+            "age": 35,
+            "email": "r.sengupta@school.edu",
+            "subject": "Computer Science",
+            "emp_id": "TCH-003"
+        }
+    ]
+}
